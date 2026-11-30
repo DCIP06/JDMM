@@ -1,9 +1,53 @@
 {
- "generated_at": "2026-11-27T13:39:23Z",
+ "generated_at": "2026-11-30T15:06:54Z",
  "source": "https://www.departement06.fr/offres-demploi",
- "count": 44,
+ "count": 46,
  "count_dcip": 8,
  "offers": [
+  {
+   "id": "agent-forestier-des-parcs-naturels-departementaux-secteur-est-hf-21278",
+   "titre": "Agent forestier des Parcs naturels départementaux - secteur Est H/F (21278)",
+   "url": "https://www.departement06.fr/offres-demploi/agent-forestier-des-parcs-naturels-departementaux-secteur-est-hf-21278",
+   "domaine": "",
+   "categorie": "C",
+   "categories": [
+    "C"
+   ],
+   "filiere": "TECHNIQUE",
+   "filieres": [
+    "TECHNIQUE"
+   ],
+   "deadline": "2026-12-31",
+   "deadline_label": "31 décembre 2026",
+   "publie_le": "2026-11-30",
+   "resume": "Au sein de ce secteur, l'agent forestier assure l'entretien, la sécurité et l'aménagement des espaces naturels, en garantissant leur propreté, leur accessibilité et leur valorisation, tout en contribuant à la préservation de l'environnement, à l…",
+   "dcip": false,
+   "service": "",
+   "appariement": "",
+   "candidature_permanente": false
+  },
+  {
+   "id": "agent-forestier-des-parcs-naturels-departementaux-secteur-ouest-hf-21285",
+   "titre": "Agent forestier des parcs naturels départementaux secteur ouest H/F (21285)",
+   "url": "https://www.departement06.fr/offres-demploi/agent-forestier-des-parcs-naturels-departementaux-secteur-ouest-hf-21285",
+   "domaine": "",
+   "categorie": "C",
+   "categories": [
+    "C"
+   ],
+   "filiere": "TECHNIQUE",
+   "filieres": [
+    "TECHNIQUE"
+   ],
+   "deadline": "2026-12-31",
+   "deadline_label": "31 décembre 2026",
+   "publie_le": "2026-11-30",
+   "resume": "Au sein de ce secteur, l'agent forestier assure l'entretien, la sécurité et l'aménagement des espaces naturels, en garantissant leur propreté, leur accessibilité et leur valorisation, tout en contribuant à la préservation de l'environnement, à l…",
+   "dcip": false,
+   "service": "",
+   "appariement": "",
+   "candidature_permanente": false
+  },
   {
    "id": "charge-de-mission-energies-thermiques-renouvelables-hf-33329",
    "titre": "Chargé de mission énergies thermiques renouvelables H/F (33329)",
@@ -151,8 +195,8 @@
    "filieres": [
     "ADMINISTRATIVE"
    ],
-   "deadline": "2026-11-30",
-   "deadline_label": "30 novembre 2026",
+   "deadline": "2026-12-31",
+   "deadline_label": "31 décembre 2026",
    "publie_le": "2026-11-20",
    "resume": "Au sein de la section du Suivi des mineurs confiés, le chargé de dossiers des mineurs non accompagnés assure la gestion des dossiers et le suivi des procédures administratives et judiciaires du mineur confié au département.",
    "dcip": false,
@@ -262,8 +306,8 @@
    "filieres": [
     "ADMINISTRATIVE"
    ],
-   "deadline": "2026-11-30",
-   "deadline_label": "30 novembre 2026",
+   "deadline": "2026-12-31",
+   "deadline_label": "31 décembre 2026",
    "publie_le": "2026-11-06",
    "resume": "Le chargé de suivi des EHPAD assure le suivi administratif, financier et réglementaire des établissements d'hébergement pour personnes âgées, en lien avec les services de l'ARS, afin de garantir la qualité, la conformité et l'évolution des…",
    "dcip": false,
@@ -284,8 +328,8 @@
    "filieres": [
     "TECHNIQUE"
    ],
-   "deadline": "2026-11-30",
-   "deadline_label": "30 novembre 2026",
+   "deadline": "2026-12-31",
+   "deadline_label": "31 décembre 2026",
    "publie_le": "2026-11-03",
    "resume": "Au sein du service, le chargé d'opération assure la fiabilité, la sécurité, la conformité réglementaire et l'amélioration continue des installations électriques, des systèmes de sécurité incendie (SSI) et des équipements de courants faibles du…",
    "dcip": false,
@@ -418,8 +462,8 @@
    "filieres": [
     "ADMINISTRATIVE"
    ],
-   "deadline": "2026-11-30",
-   "deadline_label": "30 novembre 2026",
+   "deadline": "2026-12-31",
+   "deadline_label": "31 décembre 2026",
    "publie_le": "2026-10-23",
    "resume": "Au sein de la section gestion administrative et financière des établissements et services, le chargé du contrôle financier assure une gestion financière rigoureuse, prospective et optimisée des établissements et services de l'aide sociale à l…",
    "dcip": false,
@@ -482,8 +526,8 @@
    "filieres": [
     "TECHNIQUE"
    ],
-   "deadline": "2026-11-30",
-   "deadline_label": "30 novembre 2026",
+   "deadline": "2026-12-31",
+   "deadline_label": "31 décembre 2026",
    "publie_le": "2026-10-16",
    "resume": "Au sein du service Energie et fluides, le chargé d'études et de projets CVC, ventilation et plomberie assiste le chef de service dans la coordination des activités des personnels placés sous son autorité. Il garantit la conception, la conformité, le…",
    "dcip": true,
@@ -505,8 +549,8 @@
    "filieres": [
     "ADMINISTRATIVE"
    ],
-   "deadline": "2026-11-30",
-   "deadline_label": "30 novembre 2026",
+   "deadline": "2026-12-31",
+   "deadline_label": "31 décembre 2026",
    "publie_le": "2026-10-14",
    "resume": "Au sein de la section Suivi des enfants confiés, le référent suivi parcours des MNA assure l'accompagnement et le suivi des enfants, adolescents et jeunes adultes confiés, en coordonnant les acteurs internes et externes, afin de répondre à leurs…",
    "dcip": false,
@@ -615,8 +659,8 @@
    "filieres": [
     "ADMINISTRATIVE"
    ],
-   "deadline": "2026-11-30",
-   "deadline_label": "30 novembre 2026",
+   "deadline": "2026-12-31",
+   "deadline_label": "31 décembre 2026",
    "publie_le": "2026-10-02",
    "resume": "Au sein de la section gestion administrative et financière des établissements et services, le contrôleur de gestion du suivi des ESMS de la protection de l'enfance, contribue à la structuration, à la fiabilisation et à l'optimisation du…",
    "dcip": false,
@@ -637,8 +681,8 @@
    "filieres": [
     "TECHNIQUE"
    ],
-   "deadline": "2026-11-30",
-   "deadline_label": "30 novembre 2026",
+   "deadline": "2026-12-31",
+   "deadline_label": "31 décembre 2026",
    "publie_le": "2026-10-01",
    "resume": "Au sein d'une équipe du service maintenance, le chargé d'opérations conçoit et fait réaliser par des entreprises divers travaux d'extension, de restructuration, de réhabilitation, de grosses réparations, d'aménagement et d'entretien concernant le…",
    "dcip": false,
@@ -681,8 +725,8 @@
    "filieres": [
     "MEDICO-SOCIALE"
    ],
-   "deadline": "2026-11-30",
-   "deadline_label": "30 novembre 2026",
+   "deadline": "2026-12-31",
+   "deadline_label": "31 décembre 2026",
    "publie_le": "2026-09-18",
    "resume": "L'infirmier mobile dispositif de prévention de l'exploitation sexuelle des mineurs au Carrefour Santé Jeunes en SDPMI participe à la mise en oeuvre de la politique du Conseil Départemental des Alpes-Maritimes en assurant sur son territoire d…",
    "dcip": false,
@@ -726,8 +770,8 @@
    "filieres": [
     "TECHNIQUE"
    ],
-   "deadline": "2026-11-30",
-   "deadline_label": "30 novembre 2026",
+   "deadline": "2026-12-31",
+   "deadline_label": "31 décembre 2026",
    "publie_le": "2026-08-29",
    "resume": "Au sein du service énergie et fluides, l'ingénieur chargé d'études conçoit, fait réaliser, en régie directe ou par des entreprises, des travaux de création de locaux, de restructuration ou rénovation concernant le patrimoine bâti. Il gère les…",
    "dcip": true,
@@ -772,8 +816,8 @@
    "filieres": [
     "ADMINISTRATIVE"
    ],
-   "deadline": "2026-11-30",
-   "deadline_label": "30 novembre 2026",
+   "deadline": "2026-12-31",
+   "deadline_label": "31 décembre 2026",
    "publie_le": "2026-05-11",
    "resume": "Au sein de la section Appréciations, mise à l'abri et évaluations, l'appréciateur de la minorité assure l'évaluation objective et rigoureuse de la minorité et de la vulnérabilité de personnes se déclarant mineures et isolées, en collaboration avec…",
    "dcip": false,
