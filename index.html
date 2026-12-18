@@ -3,27 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DCIP — Département des Alpes-Maritimes</title>
-<!-- Deux applications distinctes, chacune avec son adresse et son QR code :
-     · postes/ — les postes vacants et la demande de fiche
-     · quiz/   — les trois quiz du stand
-     Cette page ne fait que rediriger vers les postes ; elle n'ajoute pas un
-     écran d'accueil qui ne figure dans aucun des fichiers de référence. -->
-<meta http-equiv="refresh" content="0; url=postes/">
-<link rel="canonical" href="postes/">
-<link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+<meta name="robots" content="noindex">
+<title>Dispositif terminé — DCIP, Département des Alpes-Maritimes</title>
 <style>
   body { font-family: system-ui, sans-serif; margin: 0; padding: 3rem 1.5rem;
-         background: #FAFAF8; color: #042C53; text-align: center; }
-  a { display: inline-block; margin: .5rem; padding: .8rem 1.4rem; border-radius: 8px;
+         background: #FAFAF8; color: #042C53; text-align: center; line-height: 1.5; }
+  main { max-width: 34rem; margin: 0 auto; }
+  h1 { font-size: 1.6rem; margin: 0 0 1rem; }
+  a.bouton { display: inline-block; margin-top: 1rem; padding: .8rem 1.4rem; border-radius: 8px;
       background: #042C53; color: #fff; text-decoration: none; font-weight: 600; }
 </style>
 </head>
 <body>
-  <p>Redirection vers les postes vacants…</p>
-  <p>
-    <a href="postes/">Les postes vacants</a>
-    <a href="quiz/">Les trois quiz</a>
-  </p>
+<main>
+  <h1>Ce dispositif est terminé</h1>
+  <p>L'application « Métiers &amp; Mobilité » de la DCIP accompagnait un stand. Elle n'est plus en service : les quiz et la demande de fiche de poste sont fermés.</p>
+  <p>Les offres d'emploi du Département des Alpes-Maritimes restent consultables sur son site.</p>
+  <p><a class="bouton" href="https://www.departement06.fr/offres-demploi">Voir les offres du Département</a></p>
+</main>
+<script>
+  // Retire l'ancienne application installée sur l'appareil : service worker et caches.
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.getRegistrations().then(function (l) { l.forEach(function (r) { r.unregister(); }); });
+  }
+  if (window.caches) { caches.keys().then(function (c) { c.forEach(function (n) { caches.delete(n); }); }); }
+</script>
 </body>
 </html>

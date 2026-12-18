@@ -1,89 +1,32 @@
 <!doctype html>
-<html lang="fr" data-theme="a">
+<html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Trois quiz — DCIP, Département des Alpes-Maritimes</title>
-<meta name="description" content="Prévention incendie, gardiennage, sûreté : trois quiz du stand de la DCIP au Département des Alpes-Maritimes.">
-<meta name="theme-color" content="#042C53">
-<meta name="color-scheme" content="light">
-
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="../assets/icons/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="icon" href="../assets/icons/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Quiz DCIP">
-
-<!-- Les modules sont annoncés ici, tous ensemble. Sans cela le navigateur les
-     découvre les uns après les autres, en descendant l'arbre des imports : sur
-     le réseau d'un hall d'exposition, ces trois allers-retours retardaient de
-     six secondes la première requête de données, et l'écran restait vide.
-
-     Les polices ne sont plus préchargées : 60 ko en priorité haute passaient
-     devant le contenu. `font-display: swap` affiche le texte immédiatement,
-     la police arrive ensuite. -->
-<link rel="modulepreload" href="../js/quiz/app.js">
-<link rel="modulepreload" href="../js/quiz/moteur.js">
-<link rel="modulepreload" href="../js/commun/offers.js">
-<link rel="modulepreload" href="../js/commun/interface.js">
-<link rel="modulepreload" href="../js/commun/icones.js">
-<link rel="modulepreload" href="../js/commun/store.js">
-
-<script>
-/* Les données partent ici, à la lecture de l'en-tête, et non quand les modules
-   ont fini de se charger et de s'exécuter. Sur le réseau d'un hall, config.json
-   et postes-dcip.json n'étaient demandés qu'à 5,5 s d'une page ouverte depuis 0,
-   alors que rien n'empêchait de les demander dès la première seconde.
-   offers.js consomme ces promesses si elles existent, et refait la requête
-   normalement sinon : la page reste correcte si ce bloc disparaît.
-   Un `catch` est attaché tout de suite, sans quoi un réseau absent produirait
-   un rejet non traité avant que le module ne soit là pour le recevoir. */
-window.__donneesPrechargees = {};
-for (const nom of ['config.json', 'quiz.json']) {
-  const promesse = fetch(new URL('../data/' + nom, document.baseURI), { cache: 'no-cache' });
-  promesse.catch(() => {});
-  window.__donneesPrechargees[nom] = promesse;
-}
-</script>
-
-<link rel="stylesheet" href="../css/polices.css">
-<link rel="stylesheet" href="../themes/tokens.css">
-<link rel="stylesheet" href="../themes/a.css">
-<link rel="stylesheet" href="../themes/b.css">
-<link rel="stylesheet" href="../css/base.css">
-<link rel="stylesheet" href="../css/layout.css">
-<link rel="stylesheet" href="../css/components.css">
-<link rel="stylesheet" href="../css/quiz.css">
-<link rel="stylesheet" href="../css/quiz-complements.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dispositif terminé — DCIP, Département des Alpes-Maritimes</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 3rem 1.5rem;
+         background: #FAFAF8; color: #042C53; text-align: center; line-height: 1.5; }
+  main { max-width: 34rem; margin: 0 auto; }
+  h1 { font-size: 1.6rem; margin: 0 0 1rem; }
+  a.bouton { display: inline-block; margin-top: 1rem; padding: .8rem 1.4rem; border-radius: 8px;
+      background: #042C53; color: #fff; text-decoration: none; font-weight: 600; }
+</style>
 </head>
-
 <body>
-<a class="evitement" href="#vue">Aller au contenu</a>
-
-<div class="bandeau-reseau" id="bandeau-reseau" role="status" hidden></div>
-
-<div id="vue"></div>
-
-<footer class="pied pied--quiz">
-  <nav aria-label="Liens de bas de page">
-    <a href="../postes/">Les postes vacants</a>
-    <a href="../mentions.html?doc=rgpd">Données personnelles</a>
-    <a href="../mentions.html?doc=accessibilite">Accessibilité</a>
-  </nav>
-</footer>
-
-<p class="lecteur-seul" id="annonce" role="status" aria-live="polite"></p>
-
-<noscript>
-  <div class="section">
-    <div class="bandeau bandeau--alerte">
-      Les quiz ont besoin de JavaScript pour fonctionner.
-    </div>
-  </div>
-</noscript>
-
-<script type="module" src="../js/quiz/app.js"></script>
+<main>
+  <h1>Ce dispositif est terminé</h1>
+  <p>L'application « Métiers &amp; Mobilité » de la DCIP accompagnait un stand. Elle n'est plus en service : les quiz et la demande de fiche de poste sont fermés.</p>
+  <p>Les offres d'emploi du Département des Alpes-Maritimes restent consultables sur son site.</p>
+  <p><a class="bouton" href="https://www.departement06.fr/offres-demploi">Voir les offres du Département</a></p>
+</main>
+<script>
+  // Retire l'ancienne application installée sur l'appareil : service worker et caches.
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.getRegistrations().then(function (l) { l.forEach(function (r) { r.unregister(); }); });
+  }
+  if (window.caches) { caches.keys().then(function (c) { c.forEach(function (n) { caches.delete(n); }); }); }
+</script>
 </body>
 </html>
